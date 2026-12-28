@@ -1,0 +1,21 @@
+import java.util .*;
+public class Hello {
+
+public static void main(String[] args) {
+//Your Code Here
+Scanner sc = new Scanner(System.in);
+String s=sc.next();
+String s1 = new StringBuilder(s).reverse().toString
+();
+for(int i=0;i<s.length();i++){
+if(s.charAt(i) == 'a' || s.charAt(i) == 'e' | | s.charAt(i
+) == 'i' || s.charAt(i) == 'o' | | s.charAt(i) == 'u'){
+continue;
+  }
+
+else{
+System.out.print1n(s1.charAt(i));
+  }
+  }
+  }
+  }
